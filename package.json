@@ -1,0 +1,18 @@
+{
+  "name": "game-design-course",
+  "private": true,
+  "type": "module",
+  "description": "Game Design for Small & Medium Games: free course site (VitePress) + design labs and capstones",
+  "scripts": {
+    "docs:dev": "vitepress dev docs",
+    "docs:build": "vitepress build docs",
+    "docs:preview": "vitepress preview docs",
+    "sim:tidekeeper": "node scripts/tidekeeper-sim.mjs",
+    "verify:videos": "node scripts/verify-videos.mjs",
+    "verify:lessons": "node scripts/verify-lessons.mjs"
+  },
+  "devDependencies": {
+    "vitepress": "^1.6.4",
+    "vue": "^3.5.13"
+  }
+}

@@ -1,0 +1,133 @@
+:root {
+  --vp-c-brand-1: #be185d;
+  --vp-c-brand-2: #db2777;
+  --vp-c-brand-3: #be185d;
+  --vp-c-brand-soft: rgba(219, 39, 119, 0.1);
+  /* solid fill that carries white text in both themes */
+  --cta-bg: #be185d;
+  --vp-button-brand-bg: #be185d;
+  --vp-button-brand-hover-bg: #9d174d;
+  --vp-button-brand-active-bg: #831843;
+  --vp-home-hero-name-color: transparent;
+  --vp-home-hero-name-background: linear-gradient(120deg, #be185d 20%, #f59e0b);
+  --vp-home-hero-image-background-image: linear-gradient(-45deg, #db2777 50%, #f59e0b 50%);
+  --vp-home-hero-image-filter: blur(56px);
+}
+.dark {
+  --vp-c-brand-1: #f9a8d4;
+  --vp-c-brand-2: #f472b6;
+  --vp-c-brand-3: #db2777;
+  --vp-c-brand-soft: rgba(244, 114, 182, 0.16);
+}
+
+.vp-doc table {
+  font-size: 14px;
+}
+
+/* Shared frame for the interactive design tools (LensDeck, LootLab, ...) */
+.tool {
+  margin: 28px 0;
+  border: 1px solid var(--vp-c-divider);
+  border-radius: 14px;
+  background: var(--vp-c-bg-soft);
+  padding: 14px 18px 18px;
+}
+.tool > header {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+  margin-bottom: 10px;
+}
+.tool .badge {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  background: #92400e;
+  color: #fff;
+  padding: 2px 8px;
+  border-radius: 999px;
+}
+.tool .controls {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+  gap: 10px 20px;
+  font-size: 13px;
+}
+.tool .controls label {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+.tool .controls label > span {
+  display: flex;
+  justify-content: space-between;
+  color: var(--vp-c-text-2);
+}
+.tool .controls b {
+  color: var(--vp-c-text-1);
+  font-variant-numeric: tabular-nums;
+}
+.tool input[type='range'] {
+  width: 100%;
+  accent-color: var(--vp-c-brand-1);
+}
+.tool select,
+.tool input[type='number'] {
+  border: 1px solid var(--vp-c-divider);
+  border-radius: 6px;
+  padding: 4px 6px;
+  background: var(--vp-c-bg);
+  color: var(--vp-c-text-1);
+}
+.tool button {
+  border: 1px solid var(--vp-c-divider);
+  border-radius: 8px;
+  padding: 5px 12px;
+  background: var(--vp-c-bg);
+  color: var(--vp-c-text-1);
+  font-size: 13px;
+}
+.tool button:hover {
+  border-color: var(--vp-c-brand-1);
+}
+.tool button.primary {
+  background: var(--cta-bg);
+  border-color: var(--cta-bg);
+  color: #fff;
+  font-weight: 600;
+}
+.tool svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin-top: 12px;
+  background: var(--vp-c-bg);
+  border-radius: 8px;
+}
+.tool svg text {
+  font-size: 12px;
+  fill: var(--vp-c-text-2);
+  font-family: var(--vp-font-family-base);
+}
+.tool .axis {
+  stroke: var(--vp-c-divider);
+  stroke-width: 1;
+}
+.tool .line {
+  fill: none;
+  stroke: var(--vp-c-brand-1);
+  stroke-width: 2;
+  stroke-linejoin: round;
+}
+.tool .mark {
+  fill: var(--vp-c-brand-1);
+}
+.tool .verdict {
+  margin: 12px 0 0;
+  padding: 10px 14px;
+  border-radius: 8px;
+  background: var(--vp-c-bg);
+  font-size: 14px;
+  line-height: 1.55;
+}

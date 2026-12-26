@@ -1,0 +1,7 @@
+node_modules/
+docs/.vitepress/dist/
+docs/.vitepress/cache/
+.env
+*.log
+.DS_Store
+.claude/settings.local.json

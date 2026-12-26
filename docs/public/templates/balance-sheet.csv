@@ -1,0 +1,7 @@
+Item,Cost,Attack,Armour,Special effect,Special value (your estimate),Rounds assumed,Total value = (attack+armour)*rounds+special,Value / cost,Times picked,Times won,Win rate,Notes
+Sword (anchor),8,3,0,none,0,4,=(C2+D2)*G2+F2,=H2/B2,,,=K2/J2,
+Shield,8,0,2,none,0,4,=(C3+D3)*G3+F3,=H3/B3,,,=K3/J3,
+Dagger,4,1,0,none,0,4,=(C4+D4)*G4+F4,=H4/B4,,,=K4/J4,
+Potion,5,0,0,heal 6 once,,4,=(C5+D5)*G5+F5,=H5/B5,,,=K5/J5,
+Bow,10,2,0,no damage in round 1,,4,=(C6+D6)*G6+F6,=H6/B6,,,=K6/J6,
+Lucky coin,6,0,0,reroll once per round,,4,=(C7+D7)*G7+F7,=H7/B7,,,=K7/J7,
